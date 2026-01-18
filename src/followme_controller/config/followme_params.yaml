@@ -1,0 +1,18 @@
+# Follow-Me Controller Configuration
+
+followme_controller:
+  ros__parameters:
+    # Follow behavior
+    follow_distance: 3.0      # meters behind target
+    follow_height: 2.0        # meters above target
+    max_speed: 2.0            # m/s maximum velocity
+
+    # Safety
+    safety_radius: 1.5        # minimum distance from target (meters)
+    lost_timeout: 5.0         # seconds before entering LOST state
+
+    # Takeoff
+    takeoff_height: 2.5       # meters
+
+    # Control
+    enable_auto_arm: false    # safety: require manual arm/offboard by default

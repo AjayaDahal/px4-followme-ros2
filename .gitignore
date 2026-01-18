@@ -1,0 +1,43 @@
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/tmp/
+
+# YOLO models
+*.pt
+*.onnx
+*.tflite
+*.engine
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Test outputs
+test_results/
+*.bag
+
+# External dependencies (clone separately)
+src/px4_msgs/
